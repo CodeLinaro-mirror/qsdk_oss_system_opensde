@@ -13,12 +13,10 @@
 ; --- SDE-COPYRIGHT-NOTE-END ---
 
 [general]
-type=daemon
 desc=PowerPC Power Management Unit daemon
 prio=80
 run=D_sbindir/pmud
 runopt=$PMUD_ARGS
-runmode=bg
 conffile=/etc/conf/pmud
 
 [pre-conffile]
