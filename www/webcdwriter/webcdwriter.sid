@@ -15,3 +15,14 @@
 [general]
 user=cdwserve
 group=cdwserve
+desc=The Web CD Writer server
+prio=80
+run=D_sbindir/CDWserver
+runmode=bg
+
+[stop]
+check kill -TERM D_localstatedir/run/CDWserver.pid
+rm -f D_localstatedir/run/CDWserver.pid
+
+[status]
+check lynx -dump http://localhost:12411
