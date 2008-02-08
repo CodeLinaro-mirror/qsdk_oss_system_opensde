@@ -30,6 +30,7 @@
 [M] Alejandro Mery <amery@opensde.org>
 
 [C] extra/filesystem
+[F] DIETLIBC
 
 [L] GPL
 [S] Stable
