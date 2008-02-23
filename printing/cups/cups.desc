@@ -38,6 +38,7 @@
 [M] The OpenSDE Community <list@opensde.org>
 
 [C] extra/server extra/printing
+[F] NO-LIBTOOL-FIX
 
 [F] PRINTER
 
