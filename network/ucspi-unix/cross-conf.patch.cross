@@ -76,7 +76,7 @@ diff -ruN ucspi-unix-0.36/Makefile ucspi-unix-0.36-cross-conf/Makefile
 +host-load: conf-hostld
 +	( echo '#!/bin/sh';\
 +	  echo 'main="$$1"; shift';\
-+	  echo exec `head -1 conf-hostld` '-o "$$main" "$$main.o" $${1+"$$@"}' -lsysdeps;\
++	  echo exec `head -1 conf-hostld` '-o "$$main" "$$main.o" $${1+"$$@"}' -lbg-sysdeps;\
 +	) >host-load
 +	chmod 755 host-load
 +
