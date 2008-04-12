@@ -1,0 +1,8 @@
+paxctl: sbin/paxctl
+paxctl: usr/share/man/man1/paxctl.1
+paxctl: var/adm/cksums/paxctl
+paxctl: var/adm/dependencies/paxctl
+paxctl: var/adm/descs/paxctl
+paxctl: var/adm/flists/paxctl
+paxctl: var/adm/md5sums/paxctl
+paxctl: var/adm/packages/paxctl
