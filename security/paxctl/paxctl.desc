@@ -36,8 +36,8 @@
 
 [L] OpenSource
 [S] Stable
-[V] 0.5
+[V] 0.5-1
 [P] X -----5---9 110.000
 
 [D] 1979315920 paxctl-0.5.tar.gz http://pax.grsecurity.net/
-[D] 3048938916 pax-linux-2.6.24.4-test37.patch http://grsecurity.net/test/
+[D] 1902049591 pax-linux-2.6.24.4-test41.patch http://grsecurity.net/test/
