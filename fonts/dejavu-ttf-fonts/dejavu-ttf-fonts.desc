@@ -13,7 +13,7 @@
 [COPY] GNU General Public License can be found in the file COPYING.
 [COPY] --- SDE-COPYRIGHT-NOTE-END ---
 
-[I] a font family based on Bitstream Vera Fonts
+[I] A font family based on Bitstream Vera Fonts
 
 [T] The DejaVu fonts are a font family based on the Bitstream Vera Fonts. Its
 [T] purpose is to provide a wider range of characters while maintaining the
@@ -30,6 +30,6 @@
 [L] OpenSource
 [S] Stable
 [V] 2.26
-[P] X -----5---9 800.000
+[P] X -?---5---9 800.000
 
 [D] 907906945 dejavu-fonts-ttf-2.26.tar.bz2 http://dl.sourceforge.net/sourceforge/dejavu/
