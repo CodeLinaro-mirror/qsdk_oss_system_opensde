@@ -33,7 +33,7 @@
 [M] The OpenSDE Community <list@opensde.org>
 
 [C] extra/crypto
-[F] FPIC-QUIRK LIBTOOL-QUIRK
+[F] FPIC-QUIRK
 
 [L] GPL
 [S] Beta
