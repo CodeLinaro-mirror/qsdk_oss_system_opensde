@@ -49,3 +49,4 @@
 [CV-URL] http://nginx.org/en/download.html
 
 [D] 4143773363 nginx-0.8.50.tar.gz http://nginx.org/download/
+[D] X nginx-mod_wsgi-r258.tar.gz !http://hg.mperillo.ath.cx/nginx/mod_wsgi/archive/8994b058d2db.tar.gz
