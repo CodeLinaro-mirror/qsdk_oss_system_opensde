@@ -25,6 +25,7 @@
 [M] The OpenSDE Community <list@opensde.org>
 
 [C] base/development
+[F] NOPARALLEL
 
 [L] OpenSource
 [S] Stable
