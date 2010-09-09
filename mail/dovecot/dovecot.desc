@@ -33,14 +33,10 @@
 
 [L] GPL
 [S] Stable
-[V] 1.2.15
+[V] 2.0.0
 [P] X -----5---9 194.300
 
 [CV-URL] http://www.dovecot.org/download.html
 
-[SRC] tar
-[D] 2754220976 dovecot-1.2.15.tar.gz http://dovecot.org/releases/1.2/
-[D] 237815125 dovecot-1.2.15-managesieve-0.11.12.diff.gz http://www.rename-it.nl/dovecot/1.2/
-[D] 2057340388 dovecot-1.2-sieve-0.1.18.tar.gz http://www.rename-it.nl/dovecot/1.2/
-[D] 105052969 dovecot-1.2-managesieve-0.11.12.tar.gz http://www.rename-it.nl/dovecot/1.2/
+[D] 1912124514 dovecot-2.0.0.tar.gz http://dovecot.org/releases/2.0/
 
