@@ -31,11 +31,9 @@
 
 [L] MIT
 [S] Beta
-[V] 2.0.0-beta9
+[V] 2.0.0-beta10
 [P] X -?---5---9 109.801
 
 [CV-URL] http://luajit.org/download.html
 
-[D] 2960711146 LuaJIT-2.0.0-beta9.tar.gz http://luajit.org/download/
-# official hotfixes
-[D] 674855882 LuaJit-2.0.0-beta9-hotfix1.patch !http://luajit.org/download/beta9_hotfix1.patch
+[D] 3137403379 LuaJIT-2.0.0-beta10.tar.gz http://luajit.org/download/
