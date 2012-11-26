@@ -37,3 +37,5 @@
 [P] X -1-3---7-9 102.000
 
 [D] 356532305 perl-5.16.0.tar.gz http://www.cpan.org/src/5.0/
+#[D] 625481311 perl-5.16.0-cross-0.7.tar.gz http://dl.sourceforge.net/sourceforge/perlcross.berlios/
+[D] 625481311 perl-5.16.0-cross-0.7.tar.gz http://download.berlios.de/perlcross/
