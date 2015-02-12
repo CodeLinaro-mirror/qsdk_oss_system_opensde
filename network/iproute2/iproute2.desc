@@ -36,8 +36,7 @@
 
 [L] GPL
 [S] Stable
-[V] 3.10.0
+[V] 3.19.0
 [P] X -?---5---9 190.000
 
-[D] 2492299454 iproute2-3.10.0.tar.bz2 ftp://ftp.kernel.org/pub/linux/utils/net/iproute2/
-#[D] 2230047247 iproute2-2.6.35.tar.bz2 http://devresources.linuxfoundation.org/dev/iproute2/download/
+[D] 2558578723 iproute2-3.19.0.tar.xz ftp://ftp.kernel.org/pub/linux/utils/net/iproute2/
