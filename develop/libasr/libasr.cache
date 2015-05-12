@@ -1,0 +1,21 @@
+
+[TIMESTAMP] 1431425336 Tue May 12 10:08:56 2015
+[BUILDTIME] 20 (5)
+[SIZE] 0.15 MB, 12 files
+
+[DEP] bash
+[DEP] binutils
+[DEP] coreutils
+[DEP] diffutils
+[DEP] file
+[DEP] gawk
+[DEP] gcc
+[DEP] glibc
+[DEP] grep
+[DEP] groff
+[DEP] linux-header
+[DEP] make
+[DEP] openssl
+[DEP] sed
+[DEP] sysfiles
+[DEP] util-linux
