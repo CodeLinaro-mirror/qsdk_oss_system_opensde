@@ -1,0 +1,22 @@
+
+[TIMESTAMP] 1431788013 Sat May 16 14:53:33 2015
+[BUILDTIME] 25 (5)
+[SIZE] 0.82 MB, 52 files
+
+[DEP] bash
+[DEP] bdb
+[DEP] binutils
+[DEP] coreutils
+[DEP] gawk
+[DEP] gcc
+[DEP] glibc
+[DEP] grep
+[DEP] libbsd
+[DEP] libmilter
+[DEP] linux-header
+[DEP] make
+[DEP] opendbx
+[DEP] openssl
+[DEP] sed
+[DEP] sysfiles
+[DEP] util-linux
