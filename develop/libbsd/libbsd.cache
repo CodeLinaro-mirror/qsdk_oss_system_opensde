@@ -1,0 +1,29 @@
+
+[TIMESTAMP] 1431786323 Sat May 16 14:25:23 2015
+[BUILDTIME] 15 (5)
+[SIZE] 0.37 MB, 84 files
+
+[DEP] bash
+[DEP] binutils
+[DEP] coreutils
+[DEP] distribute
+[DEP] fail2ban
+[DEP] fhs
+[DEP] gcc
+[DEP] glib
+[DEP] glibc
+[DEP] groff
+[DEP] libffi
+[DEP] libxml
+[DEP] linux-header
+[DEP] make
+[DEP] opensmtpd
+[DEP] pango
+[DEP] perl
+[DEP] perl-xml-parser
+[DEP] postgresql
+[DEP] psycopg2
+[DEP] python
+[DEP] sed
+[DEP] sysfiles
+[DEP] util-linux
