@@ -37,3 +37,11 @@
 [P] X -?---5---9 179.300
 
 [D] 567334072 xen-4.5.1.tar.gz http://bits.xensource.com/oss-xen/release/4.5.1/
+[D] 133273635 xsa135-qemut-1.patch http://xenbits.xen.org/xsa/
+[D] 3802354292 xsa135-qemut-2.patch http://xenbits.xen.org/xsa/
+[D] 917923589 xsa137.patch http://xenbits.xen.org/xsa/
+[D] 1343446820 xsa138-qemut-1.patch http://xenbits.xen.org/xsa/
+[D] 2517014858 xsa138-qemut-2.patch http://xenbits.xen.org/xsa/
+[D] 4233794315 xsa138-qemuu-1.patch http://xenbits.xen.org/xsa/
+[D] 690942898 xsa138-qemuu-2.patch http://xenbits.xen.org/xsa/
+[D] 1781491334 xsa138-qemuu-3.patch http://xenbits.xen.org/xsa/
