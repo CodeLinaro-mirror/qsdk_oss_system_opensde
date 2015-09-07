@@ -14,7 +14,7 @@ devurandom: yes
 eproto: yes
 eventfd: yes
 flock: yes
-getpeerid: yes
+getpeereid: yes
 sopeercred: yes
 getpeerucred: no
 ipv6: yes
@@ -31,8 +31,8 @@ sendfile: yes
 setgroups: yes
 settimeofday: yes
 signalfd: yes
-splica: yes
+splice: yes
 strcasestr: yes
 strnlen: yes
 uint64t: yes
-devrandom:yes
+devrandom: yes
