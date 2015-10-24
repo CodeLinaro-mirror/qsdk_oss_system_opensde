@@ -29,8 +29,8 @@
 
 [L] GPL
 [S] Stable
-[V] 2.7.2
+[V] 2.7.5
 [P] X -1---5---9 107.600
 
-[D] 2302092040 patch-2.7.2.tar.gz ftp://ftp.gnu.org/pub/gnu/patch/
+[D] 2617267187 patch-2.7.5.tar.gz ftp://ftp.gnu.org/pub/gnu/patch/
 
