@@ -35,8 +35,8 @@
 
 [L] GPL
 [S] Stable
-[V] 2.6
+[V] 2.6.1
 [P] X -----5---9 700.000
 
 
-[D] 723722267 psycopg2-2.6.tar.gz http://initd.org/psycopg/tarballs/PSYCOPG-2-6/
+[D] 1119790128 psycopg2-2.6.1.tar.gz http://initd.org/psycopg/tarballs/PSYCOPG-2-6/
