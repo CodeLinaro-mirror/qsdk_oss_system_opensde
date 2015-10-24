@@ -1,0 +1,22 @@
+
+[TIMESTAMP] 1444037398 Mon Oct  5 09:29:58 2015
+[BUILDTIME] 35 (5)
+[SIZE] 0.52 MB, 42 files
+
+[DEP] bash
+[DEP] binutils
+[DEP] bzip2
+[DEP] coreutils
+[DEP] freetype
+[DEP] gcc
+[DEP] glib
+[DEP] glibc
+[DEP] grep
+[DEP] libffi
+[DEP] libpng
+[DEP] linux-header
+[DEP] make
+[DEP] perl
+[DEP] sed
+[DEP] sysfiles
+[DEP] zlib
