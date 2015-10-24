@@ -28,7 +28,7 @@
 
 [L] LGPL
 [S] Beta
-[V] 0.3.109
+[V] 0.3.110-1
 [P] X -?---5---9 108.700
 
-[D] 960017866 libaio-0.3.109.tar.bz2 http://ftp.kernel.org/pub/linux/libs/aio/
+[D] 2006905881 libaio-0.3.110-1.tar.gz https://git.fedorahosted.org/cgit/libaio.git/snapshot/
