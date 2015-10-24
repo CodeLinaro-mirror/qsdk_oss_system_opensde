@@ -28,7 +28,7 @@
 
 [L] BSD
 [S] Stable
-[V] 1.9a
+[V] 2.0
 [P] X -?---5---9 145.000
 
-[D] 425120830 tmux-1.9a.tar.gz http://dl.sourceforge.net/sourceforge/tmux/
+[D] 3000301678 tmux-2.0.tar.gz https://github.com/tmux/tmux/releases/download/2.0/ 
