@@ -29,7 +29,7 @@
 [M] The OpenSDE Community <list@opensde.org>
 
 [C] base/tool
-[F] DIETLIBC
+[F] DIETLIBC GNU99
 
 [L] GPL
 [S] Stable
